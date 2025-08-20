@@ -1,0 +1,16 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0051a3, #4099f2);
+    /* Light gradient background */
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    color: #343a40;
+    
+}
+td:first-child{
+    text-align: start;
+    white-space: nowrap;
+}
